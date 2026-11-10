@@ -3,6 +3,17 @@
    Main stylesheet
 ========================================= */
 
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--accent);
+    z-index: 2000;
+    pointer-events: none;
+}
+
 :root {
     --bg: #0b0c0e;
     --surface: #111316;
