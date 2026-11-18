@@ -68,6 +68,7 @@
         if (scrollScheduled) return;
 
         scrollScheduled = true;
+
         requestAnimationFrame(updateScroll);
 
     }, { passive: true });
@@ -78,7 +79,7 @@
     const menuButton = $(".menu-toggle");
     const navLinks = $(".nav-links");
 
-    if (menuButton && navLinks) {
+    if (menuButton && navLinks && navbar) {
 
         function closeMenu() {
             navLinks.classList.remove("menu-open");
@@ -94,8 +95,7 @@
             );
         }
 
-        menuButton.addEventListener("click", () => {
-
+        function toggleMenu() {
             const isOpen =
                 menuButton.getAttribute("aria-expanded") === "true";
 
@@ -110,10 +110,11 @@
             );
 
             navLinks.classList.toggle("menu-open", !isOpen);
+        }
 
-        });
+        menuButton.addEventListener("click", toggleMenu);
 
-        $$("a", navLinks).forEach(link => {
+        $$(".nav-links a").forEach(link => {
             link.addEventListener("click", closeMenu);
         });
 
@@ -124,15 +125,13 @@
         });
 
         document.addEventListener("click", event => {
-            if (
-                !navbar.contains(event.target)
-            ) {
+            if (!navbar.contains(event.target)) {
                 closeMenu();
             }
         });
 
         window.addEventListener("resize", () => {
-            if (window.innerWidth > 650) {
+            if (window.innerWidth > 760) {
                 closeMenu();
             }
         });

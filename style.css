@@ -3,17 +3,6 @@
    Main stylesheet
 ========================================= */
 
-.scroll-progress {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 0;
-    height: 3px;
-    background: var(--accent);
-    z-index: 2000;
-    pointer-events: none;
-}
-
 :root {
     --bg: #0b0c0e;
     --surface: #111316;
@@ -26,6 +15,7 @@
 
     --accent: #e99a5b;
     --accent-light: #f4b77f;
+    --success: #a2bca7;
 
     --font: 'Manrope', sans-serif;
     --mono: 'DM Mono', monospace;
@@ -71,13 +61,27 @@ button {
 }
 
 
+/* SCROLL PROGRESS */
+
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--accent);
+    z-index: 2000;
+    pointer-events: none;
+}
+
+
 /* NAVIGATION */
 
 .navbar {
     position: fixed;
     inset: 0 0 auto;
-
     height: 76px;
+
     padding: 0 max(7%, calc((100% - var(--container)) / 2));
 
     display: flex;
@@ -86,6 +90,7 @@ button {
 
     background: rgba(11, 12, 14, 0.88);
     backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
 
     border-bottom: 1px solid transparent;
     z-index: 1000;
@@ -113,11 +118,11 @@ button {
 
 .nav-links {
     display: flex;
-    gap: 32px;
+    gap: 25px;
 }
 
 .nav-links a {
-    font-size: 0.82rem;
+    font-size: 0.78rem;
     color: var(--muted);
     transition: color 0.25s ease;
 }
@@ -426,7 +431,7 @@ button {
 }
 
 .project-status.completed {
-    color: #a2bca7;
+    color: var(--success);
 }
 
 
@@ -594,7 +599,6 @@ button {
 
 .tags span {
     padding: 5px 9px;
-
     border: 1px solid var(--border);
 
     font-family: var(--mono);
@@ -611,6 +615,204 @@ button {
 
 .featured-card:hover {
     border-color: var(--accent);
+}
+
+
+/* BIZCRAFT ACHIEVEMENT */
+
+.project-achievement {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 4px 15px;
+
+    margin-top: 25px;
+    padding: 17px 0;
+
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.achievement-label {
+    font-family: var(--mono);
+    font-size: 0.58rem;
+    letter-spacing: 1px;
+    color: var(--muted);
+}
+
+.project-achievement strong {
+    grid-column: 2;
+    grid-row: 1 / 3;
+
+    color: var(--accent);
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -2px;
+}
+
+.project-achievement strong span {
+    font-size: 0.95rem;
+    color: var(--muted);
+    letter-spacing: 0;
+}
+
+.achievement-caption {
+    font-size: 0.75rem;
+    color: var(--success);
+}
+
+.text-link {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+
+    margin-top: 17px;
+
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.text-link span {
+    transition: transform 0.2s ease;
+}
+
+.text-link:hover span {
+    transform: translate(3px, -3px);
+}
+
+
+/* RECOGNITION */
+
+.recognition-section {
+    background: #101113;
+}
+
+.recognition-card {
+    padding: 35px;
+
+    border: 1px solid rgba(233, 154, 91, 0.3);
+    background: linear-gradient(
+        135deg,
+        rgba(233, 154, 91, 0.055),
+        transparent 55%
+    );
+}
+
+.recognition-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.recognition-top h3 {
+    margin-top: 12px;
+    font-size: 2.5rem;
+    letter-spacing: -2px;
+}
+
+.recognition-subtitle {
+    margin-top: 5px;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.recognition-score {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.recognition-score strong {
+    color: var(--accent);
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    line-height: 1;
+    letter-spacing: -4px;
+}
+
+.recognition-score strong span {
+    font-size: 0.55em;
+}
+
+.recognition-score > span {
+    margin-top: 8px;
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 1px;
+    color: var(--muted);
+}
+
+.recognition-divider {
+    height: 1px;
+    margin: 30px 0;
+    background: var(--border);
+}
+
+.recognition-body {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 55px;
+}
+
+.recognition-description p {
+    margin-top: 17px;
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.9;
+}
+
+.recognition-description .project-type {
+    display: block;
+}
+
+.recognition-highlights {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.highlight-item {
+    padding: 17px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.015);
+}
+
+.highlight-item span {
+    display: block;
+    font-family: var(--mono);
+    font-size: 0.56rem;
+    letter-spacing: 0.8px;
+    color: var(--muted);
+}
+
+.highlight-item strong {
+    display: block;
+    margin-top: 12px;
+    color: var(--text);
+    font-size: 1.55rem;
+    letter-spacing: -1px;
+}
+
+.recognition-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    margin-top: 30px;
+    padding-top: 20px;
+
+    border-top: 1px solid var(--border);
+
+    font-family: var(--mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.8px;
+    color: var(--subtle);
+}
+
+.certificate-status {
+    color: var(--success);
 }
 
 
@@ -816,7 +1018,7 @@ footer p,
 
     transition:
         opacity 0.7s ease,
-        transform 0.7s cubic-bezier(.2,.7,.2,1);
+        transform 0.7s cubic-bezier(.2, .7, .2, 1);
 }
 
 .reveal.revealed {
@@ -875,12 +1077,17 @@ footer p,
     .project-row {
         gap: 30px;
     }
+
+    .recognition-body {
+        gap: 30px;
+    }
+
 }
 
 
 /* MOBILE NAVIGATION */
 
-@media (max-width: 650px) {
+@media (max-width: 760px) {
 
     .navbar {
         height: 70px;
@@ -1068,9 +1275,88 @@ footer p,
         letter-spacing: -3px;
     }
 
+    .recognition-card {
+        padding: 22px;
+    }
+
+    .recognition-top {
+        flex-direction: column;
+    }
+
+    .recognition-score {
+        align-items: flex-start;
+    }
+
+    .recognition-body {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .recognition-highlights {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .recognition-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .project-achievement {
+        gap: 7px;
+    }
+
     footer {
         padding: 35px 7%;
         flex-direction: column;
         align-items: flex-start;
     }
+
+}
+
+
+/* VERY SMALL SCREENS */
+
+@media (max-width: 360px) {
+
+    .nav-contact {
+        font-size: 0.68rem;
+        margin-right: 10px;
+    }
+
+    .recognition-highlights {
+        grid-template-columns: 1fr;
+    }
+
+    .recognition-top h3 {
+        font-size: 2rem;
+    }
+
+}
+/* CERTIFICATE LINK */
+
+.certificate-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 10px 14px;
+
+    border: 1px solid rgba(162, 188, 167, 0.35);
+
+    color: var(--success);
+
+    font-family: var(--mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.7px;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.certificate-link:hover {
+    background: rgba(162, 188, 167, 0.08);
+    border-color: var(--success);
+    transform: translateY(-2px);
 }
