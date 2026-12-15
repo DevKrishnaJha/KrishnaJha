@@ -1,13 +1,13 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="theme-color" content="#0b0c0e">
-    <meta name="description" content="Krishna Jha is an independent developer building games, software, AI-powered tools and experimental projects.">
-
-    <title>Krishna Jha | Developer & Creator</title>
+    <meta name="theme-color" content="#090a0c">
+    <meta name="description" content="Krishna Jha — Independent developer building games, software, AI systems and experimental projects.">
+    <meta name="author" content="Krishna Jha">
+    <title>Krishna Jha — Developer, Builder & Creator</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,121 +21,145 @@
 
     <div class="scroll-progress" aria-hidden="true"></div>
 
-    <!-- Navigation -->
-    <nav class="navbar" aria-label="Main navigation">
-
+    <!-- NAVIGATION -->
+    <header class="navbar">
         <a href="#home" class="logo" aria-label="Krishna Jha home">
             KJ<span>.</span>
         </a>
 
-        <div class="nav-links" id="navigation">
-            <a href="#home">Home</a>
+        <nav class="nav-links" id="navigation" aria-label="Main navigation">
+            <a href="#home" class="active">Home</a>
             <a href="#games">Games</a>
             <a href="#apps">Apps</a>
-            <a href="#hackathons">Hackathons</a>
-            <a href="#projects">Projects</a>
+            <a href="#hackathons">Recognition</a>
+            <a href="#projects">Experiments</a>
             <a href="#about">About</a>
-        </div>
+        </nav>
 
         <a href="#contact" class="nav-contact">
-            Get in touch <span>↗</span>
+            Let's talk <span>↗</span>
         </a>
 
-        <button
-            class="menu-toggle"
-            type="button"
+        <button class="menu-toggle" type="button"
             aria-label="Open navigation"
             aria-expanded="false"
-            aria-controls="navigation"
-        >
+            aria-controls="navigation">
             <span></span>
             <span></span>
         </button>
-
-    </nav>
-
+    </header>
 
     <main>
 
-        <!-- Hero -->
-        <section id="home" class="hero">
+        <!-- HERO -->
+        <section class="hero" id="home">
 
-            <div class="hero-content">
+            <div class="hero-grid" aria-hidden="true"></div>
 
-                <p class="eyebrow">
+            <div class="hero-content reveal">
+
+                <div class="hero-status">
                     <span class="status-dot"></span>
-                    INDEPENDENT DEVELOPER · INDIA
-                </p>
+                    INDEPENDENT DEVELOPER
+                    <span class="status-divider">/</span>
+                    INDIA
+                </div>
+
+                <p class="hero-intro">HELLO, WORLD. I'M KRISHNA.</p>
 
                 <h1>
-                    Ideas into
-                    <span>reality.</span>
+                    I build
+                    <span>what's next.</span>
                 </h1>
 
                 <p class="hero-description">
-                    I'm Krishna Jha. I build games, software,
-                    AI-powered tools and experimental projects.
-                    Turning ideas into things people can actually use.
+                    Developer, creator and curious problem solver.
+                    I turn ambitious ideas into games, applications,
+                    AI-powered systems and real products.
                 </p>
 
                 <div class="hero-buttons">
-
                     <a href="#projects" class="btn primary">
                         Explore my work <span>↗</span>
                     </a>
 
                     <a href="#about" class="btn secondary">
-                        More about me
+                        Discover my story
                     </a>
-
                 </div>
 
                 <div class="hero-meta">
-                    <span>BUILDING INDEPENDENTLY</span>
-                    <span>GAMES · SOFTWARE · AI</span>
+                    <div>
+                        <span class="meta-label">FOCUS</span>
+                        <span>SOFTWARE · GAMES · AI</span>
+                    </div>
+                    <div>
+                        <span class="meta-label">APPROACH</span>
+                        <span>IDEA → BUILD → IMPROVE</span>
+                    </div>
                 </div>
 
             </div>
 
-            <div class="hero-decoration" aria-hidden="true">
-                <div class="decoration-ring ring-one"></div>
-                <div class="decoration-ring ring-two"></div>
-                <div class="decoration-center">KJ</div>
-                <div class="decoration-cross">+</div>
+            <div class="hero-visual" aria-hidden="true">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit orbit-three"></div>
+
+                <div class="orbit-dot dot-one"></div>
+                <div class="orbit-dot dot-two"></div>
+                <div class="orbit-dot dot-three"></div>
+
+                <div class="hero-monogram">KJ<span>.</span></div>
+
+                <div class="visual-caption">
+                    <span>CREATIVE ENGINEERING</span>
+                    <span>EST. IN CURIOSITY</span>
+                </div>
             </div>
 
             <div class="hero-index">01 / 06</div>
 
+            <a href="#games" class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <span class="scroll-line"></span>
+            </a>
+
         </section>
 
 
-        <!-- Games -->
+        <!-- INTRO STRIP -->
+        <section class="marquee-section" aria-label="Areas of work">
+            <div class="marquee-track">
+                <span>GAME DEVELOPMENT</span><i>✳</i>
+                <span>SOFTWARE ENGINEERING</span><i>✳</i>
+                <span>ARTIFICIAL INTELLIGENCE</span><i>✳</i>
+                <span>PRODUCT BUILDING</span><i>✳</i>
+                <span>GAME DEVELOPMENT</span><i>✳</i>
+                <span>SOFTWARE ENGINEERING</span><i>✳</i>
+                <span>ARTIFICIAL INTELLIGENCE</span><i>✳</i>
+                <span>PRODUCT BUILDING</span><i>✳</i>
+            </div>
+        </section>
+
+
+        <!-- GAMES -->
         <section id="games" class="section">
 
             <div class="section-heading reveal">
-
                 <div>
-                    <p class="eyebrow">01 — INTERACTIVE ENTERTAINMENT</p>
+                    <p class="eyebrow">01 / INTERACTIVE ENTERTAINMENT</p>
                     <h2>Games<span class="accent">.</span></h2>
                 </div>
-
-                <p>
-                    Playable ideas, experiments and worlds
-                    built through code.
-                </p>
-
+                <p>Experiments, challenges and interactive worlds built through code.</p>
             </div>
 
             <div class="project-grid">
 
-                <!-- Tap Cricket -->
                 <article class="project-card reveal">
-
                     <div class="card-top">
                         <span class="project-index">GAME / 001</span>
-                        <span class="project-status completed">
-                            COMPLETED · V2
-                        </span>
+                        <span class="project-status completed">COMPLETED · V2</span>
                     </div>
 
                     <div class="project-art cricket-art">
@@ -145,69 +169,54 @@
                     </div>
 
                     <div class="card-content">
-
                         <h3>Tap Cricket</h3>
-
                         <p>
                             An arcade cricket game built around timing,
-                            reaction and one-tap gameplay.
+                            reaction and one-tap gameplay. Simple controls,
+                            engaging mechanics and a focus on fun.
                         </p>
-
                         <div class="tags">
                             <span>Unity</span>
                             <span>Arcade</span>
                             <span>Cricket</span>
                         </div>
-
                     </div>
-
                 </article>
 
-                <!-- Thumb Six  -->
-                 <article class="project-card reveal">
+
+                <article class="project-card reveal">
                     <div class="card-top">
                         <span class="project-index">GAME / 002</span>
-                        <span class="project-status completed">
-                            COMPLETED · V1
-                        </span>
+                        <span class="project-status completed">COMPLETED · V1</span>
                     </div>
 
                     <div class="project-art thumb-art">
                         <span class="art-label">THUMB</span>
                         <span class="art-symbol">✦</span>
-                        <span class="art-bottom">CRICKET / ARCADE</span>
+                        <span class="art-bottom">CRICKET / MOBILE</span>
                     </div>
 
                     <div class="card-content">
-
                         <h3>Thumb Six</h3>
-
                         <p>
-                           ThumbSix is a  hand-cricket game that 
-                           brings the familiar playground game to Android. 
-                           It lets players compete in turn-based
-                           cricket matches through a digital experience
-                           built around the simplicity and excitement of hand cricket.
+                            A digital hand-cricket game that brings the
+                            familiar playground experience to Android.
+                            Players compete in turn-based matches through
+                            simple and exciting gameplay.
                         </p>
-
                         <div class="tags">
                             <span>Unity</span>
                             <span>Arcade</span>
                             <span>Mobile</span>
                         </div>
-
                     </div>
-
                 </article>
 
-                <!-- Retail Rivals -->
-                <article class="project-card reveal">
 
+                <article class="project-card reveal">
                     <div class="card-top">
                         <span class="project-index">GAME / 003</span>
-                        <span class="project-status developing">
-                            IN DEVELOPMENT
-                        </span>
+                        <span class="project-status developing">IN DEVELOPMENT</span>
                     </div>
 
                     <div class="project-art retail-art">
@@ -217,64 +226,48 @@
                     </div>
 
                     <div class="card-content">
-
                         <h3>Retail Rivals</h3>
-
                         <p>
                             A business simulation game where players
                             build shops, manage resources and compete
                             against AI-controlled rivals.
                         </p>
-
                         <div class="tags">
                             <span>Unity</span>
                             <span>Simulation</span>
                             <span>Strategy</span>
                         </div>
-
                     </div>
-
                 </article>
 
             </div>
-
         </section>
 
 
-        <!-- Applications -->
-        <section id="apps" class="section">
+        <!-- APPLICATIONS -->
+        <section id="apps" class="section apps-section">
 
             <div class="section-heading reveal">
-
                 <div>
-                    <p class="eyebrow">02 — SOFTWARE & APPLICATIONS</p>
-                    <h2>Applications<span class="accent">.</span></h2>
+                    <p class="eyebrow">02 / SOFTWARE & APPLICATIONS</p>
+                    <h2>Things I've built<span class="accent">.</span></h2>
                 </div>
-
-                <p>
-                    Tools and products designed to solve
-                    actual problems.
-                </p>
-
+                <p>Software ideas transformed into useful products and experiences.</p>
             </div>
 
             <div class="project-grid">
 
-                <!-- BizCraft -->
+                <!-- BIZCRAFT -->
                 <article class="project-card featured-card reveal">
 
                     <div class="card-top">
                         <span class="project-index">PRODUCT / 001</span>
-                        <span class="project-status completed">
-                            HACKATHON SUBMISSION
-                        </span>
+                        <span class="project-status completed">HACKATHON SUBMISSION</span>
                     </div>
 
                     <div class="project-art bizcraft-art">
                         <span class="bizcraft-mark">B<span>.</span></span>
-                        <span class="bizcraft-caption">
-                            YOUR BUSINESS. YOUR WEBSITE.
-                        </span>
+                        <span class="bizcraft-caption">YOUR BUSINESS. YOUR WEBSITE.</span>
                         <span class="art-bottom">AI / WEBSITE BUILDER</span>
                     </div>
 
@@ -282,15 +275,15 @@
 
                         <div class="card-title-row">
                             <h3>BizCraft</h3>
-                            <span class="featured-label">FEATURED</span>
+                            <span class="featured-label">FEATURED PROJECT</span>
                         </div>
 
                         <p>
-                            An AI-powered website builder specialised
-                            for local and small businesses. Users can
-                            provide business information, generate
-                            responsive websites, preview them and
-                            export editable source files.
+                            An AI-powered website builder specialised for
+                            local and small businesses. Users provide
+                            business information, generate responsive
+                            websites, preview them and export editable
+                            source files.
                         </p>
 
                         <div class="tags">
@@ -301,32 +294,25 @@
                         </div>
 
                         <div class="project-achievement">
-                            <span class="achievement-label">
-                                VIBE FORGE · FIRST HACKATHON
-                            </span>
+                            <div>
+                                <span class="achievement-label">VIBE FORGE · FIRST HACKATHON</span>
+                                <p>Certificate of Participation</p>
+                            </div>
                             <strong>88<span>/100</span></strong>
-                            <span class="achievement-caption">
-                                Certificate of Participation
-                            </span>
                         </div>
 
-                       <a href="#hackathons" class="text-link">
-                             View competition results <span>↗</span>
+                        <a href="#hackathons" class="text-link">
+                            Explore achievement <span>↗</span>
                         </a>
-
                     </div>
-
                 </article>
 
 
-                <!-- ScoreX -->
+                <!-- SCOREX -->
                 <article class="project-card reveal">
-
                     <div class="card-top">
                         <span class="project-index">APP / 002</span>
-                        <span class="project-status developing">
-                            IN DEVELOPMENT
-                        </span>
+                        <span class="project-status developing">IN DEVELOPMENT</span>
                     </div>
 
                     <div class="project-art scorex-art">
@@ -335,34 +321,26 @@
                     </div>
 
                     <div class="card-content">
-
                         <h3>ScoreX</h3>
-
                         <p>
                             A cricket scoring application featuring
                             a full-match scoring engine and match
                             management functionality.
                         </p>
-
                         <div class="tags">
                             <span>Flutter</span>
                             <span>Dart</span>
                             <span>Cricket</span>
                         </div>
-
                     </div>
-
                 </article>
 
 
-                <!-- Hearth -->
+                <!-- HEARTH -->
                 <article class="project-card reveal">
-
                     <div class="card-top">
                         <span class="project-index">APP / 003</span>
-                        <span class="project-status completed">
-                            MVP COMPLETED
-                        </span>
+                        <span class="project-status completed">MVP COMPLETED</span>
                     </div>
 
                     <div class="project-art hearth-art">
@@ -371,34 +349,26 @@
                     </div>
 
                     <div class="card-content">
-
                         <h3>Hearth</h3>
-
                         <p>
                             A private family messaging application
                             featuring real-time conversations,
                             notifications and important alerts.
                         </p>
-
                         <div class="tags">
                             <span>React Native</span>
                             <span>TypeScript</span>
                             <span>Supabase</span>
                         </div>
-
                     </div>
-
                 </article>
 
 
-                <!-- Care Bell -->
+                <!-- CARE BELL -->
                 <article class="project-card reveal">
-
                     <div class="card-top">
                         <span class="project-index">APP / 004</span>
-                        <span class="project-status completed">
-                            COMPLETED
-                        </span>
+                        <span class="project-status completed">COMPLETED</span>
                     </div>
 
                     <div class="project-art care-art">
@@ -407,82 +377,56 @@
                     </div>
 
                     <div class="card-content">
-
                         <h3>Care Bell</h3>
-
                         <p>
                             A utility application concept designed
                             to make everyday reminders and tasks
                             easier to manage.
                         </p>
-
                         <div class="tags">
                             <span>MIT App Inventor</span>
                             <span>Utility</span>
                             <span>Android</span>
                         </div>
-
                     </div>
-
                 </article>
 
             </div>
-
         </section>
 
 
-        <!-- Recognition -->
+        <!-- HACKATHONS -->
         <section id="hackathons" class="section recognition-section">
 
             <div class="section-heading reveal">
-
                 <div>
-                    <p class="eyebrow">03 — COMPETITIONS & BUILDS</p>
-                    <h2>Hackathons<span class="accent">.</span></h2>
+                    <p class="eyebrow">03 / COMPETITIONS & RECOGNITION</p>
+                    <h2>Proof of building<span class="accent">.</span></h2>
                 </div>
-
-                <p>
-                    Competitions, milestones and recognition
-                    earned through building.
-                </p>
-
+                <p>Milestones earned by turning ideas into working projects.</p>
             </div>
-
 
             <article class="recognition-card reveal">
 
                 <div class="recognition-top">
-
                     <div>
-                        <span class="project-index">
-                            HACKATHON / 001
-                        </span>
-
+                        <span class="project-index">HACKATHON / 001</span>
                         <h3>Vibe Forge</h3>
-
-                        <p class="recognition-subtitle">
-                            BizCraft · First hackathon
-                        </p>
+                        <p class="recognition-subtitle">BizCraft · First hackathon</p>
                     </div>
 
                     <div class="recognition-score">
                         <strong>88<span>.00</span></strong>
                         <span>OUT OF 100</span>
                     </div>
-
                 </div>
 
-
                 <div class="recognition-divider"></div>
-
 
                 <div class="recognition-body">
 
                     <div class="recognition-description">
-
-                        <span class="project-type">
-                            CERTIFICATE OF PARTICIPATION
-                        </span>
+                        <span class="project-type">CERTIFICATE OF PARTICIPATION</span>
 
                         <p>
                             Participated in Vibe Forge with BizCraft,
@@ -502,9 +446,7 @@
                             <span>AI Development</span>
                             <span>Product Building</span>
                         </div>
-
                     </div>
-
 
                     <div class="recognition-highlights">
 
@@ -529,127 +471,96 @@
                         </div>
 
                     </div>
-
                 </div>
 
-
                 <div class="recognition-footer">
+                    <span>EVALUATED · 15 NOVEMBER 2026</span>
 
-    <span>
-        EVALUATED · 15 NOVEMBER 2026
-    </span>
-
-    <a
-        href="assets/certificates/VibeForge Certificate.pdf"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="certificate-link"
-    >
-        <span>VIEW CERTIFICATE</span>
-        <span aria-hidden="true">↗</span>
-    </a>
-
-</div>
+                    <a href="assets/certificates/VibeForge Certificate.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="certificate-link">
+                        VIEW CERTIFICATE <span>↗</span>
+                    </a>
+                </div>
 
             </article>
-
         </section>
 
 
-        <!-- Other Projects -->
+        <!-- EXPERIMENTS -->
         <section id="projects" class="section projects-section">
 
             <div class="section-heading reveal">
-
                 <div>
-                    <p class="eyebrow">04 — EXPERIMENTS & EXPLORATION</p>
-                    <h2>Beyond the usual<span class="accent">.</span></h2>
+                    <p class="eyebrow">04 / EXPERIMENTS & EXPLORATION</p>
+                    <h2>Beyond the ordinary<span class="accent">.</span></h2>
                 </div>
-
-                <p>
-                    Some ideas don't fit into a single category.
-                </p>
-
+                <p>Some ideas are too interesting to stay inside a category.</p>
             </div>
-
 
             <div class="project-list">
 
                 <article class="project-row reveal">
-
                     <div class="project-row-heading">
                         <span class="project-index">SYSTEM / 001</span>
                         <h3>KRONOS</h3>
+                        <span class="project-type">PERSONAL AI SYSTEM</span>
                     </div>
 
                     <div class="project-row-description">
-
-                        <span class="project-type">
-                            PERSONAL AI SYSTEM
-                        </span>
-
                         <p>
                             A personal AI system exploring voice interaction,
                             memory, automation and intelligent assistance.
-                            Powered by KAI, Krishna Automated Intelligence.
+                            Powered by KAI — Krishna Automated Intelligence.
                         </p>
-
                         <span class="project-tech">
                             PYTHON · AI · AUTOMATION
                         </span>
-
                     </div>
-
                 </article>
 
 
                 <article class="project-row reveal">
-
                     <div class="project-row-heading">
                         <span class="project-index">LANGUAGE / 002</span>
                         <h3>Programming Language Experiment</h3>
+                        <span class="project-type">LANGUAGE DESIGN</span>
                     </div>
 
                     <div class="project-row-description">
-
-                        <span class="project-type">
-                            LANGUAGE DESIGN
-                        </span>
-
                         <p>
                             An experimental general-purpose interpreted
                             programming language exploring custom syntax,
                             parsing and execution.
                         </p>
-
                         <span class="project-tech">
                             PYTHON · INTERPRETERS · LANGUAGE DESIGN
                         </span>
-
                     </div>
-
                 </article>
 
             </div>
-
         </section>
 
 
-        <!-- About -->
+        <!-- ABOUT -->
         <section id="about" class="section about-section">
 
             <div class="about-layout reveal">
 
                 <div class="about-heading">
-
-                    <p class="eyebrow">05 — THE DEVELOPER</p>
-
+                    <p class="eyebrow">05 / THE PERSON BEHIND THE CODE</p>
                     <h2>
                         Curiosity
                         creates
-                        <span>things.</span>
+                        <span>possibilities.</span>
                     </h2>
 
+                    <div class="about-stamp">
+                        <span>KJ</span>
+                        <span>BUILDING WITH CURIOSITY</span>
+                    </div>
                 </div>
 
                 <div class="about-description">
@@ -672,68 +583,67 @@
                         into working projects.
                     </p>
 
-                    <div class="about-interests">
+                    <p>
+                        I believe the best way to learn something
+                        is to build it, experiment with it and
+                        understand how it works.
+                    </p>
 
+                    <div class="about-interests">
                         <span>GAME DEVELOPMENT</span>
                         <span>SOFTWARE ENGINEERING</span>
                         <span>ARTIFICIAL INTELLIGENCE</span>
                         <span>PRODUCT BUILDING</span>
-
                     </div>
 
                 </div>
-
             </div>
-
         </section>
 
 
-        <!-- Contact -->
+        <!-- CONTACT -->
         <section id="contact" class="section contact-section">
 
             <div class="contact-content reveal">
-
-                <p class="eyebrow">06 — WHAT'S NEXT?</p>
+                <p class="eyebrow">06 / THE NEXT CHAPTER</p>
 
                 <h2>
                     Have an idea?
-                    <span>Let's build.</span>
+                    <span>Let's make it real.</span>
                 </h2>
 
                 <p>
                     Interested in my work, have a project idea
-                    or want to collaborate?
+                    or want to collaborate? Let's connect.
                 </p>
 
-                <a
-                    href="https://github.com/DevKrishnaJha"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn primary"
-                >
+                <a href="https://github.com/DevKrishnaJha"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn primary">
                     Find me on GitHub <span>↗</span>
                 </a>
-
             </div>
 
+            <div class="contact-decoration" aria-hidden="true">KJ.</div>
         </section>
 
     </main>
 
 
-    <!-- Footer -->
+    <!-- FOOTER -->
     <footer>
-
         <a href="#home" class="footer-logo">
             KRISHNA JHA<span>.</span>
         </a>
 
-        <p>
-            Independent developer. Building one idea at a time.
-        </p>
+        <p>Independent developer. Building one idea at a time.</p>
+
+        <a href="#home" class="back-to-top">
+            BACK TO TOP ↑
+        </a>
 
         <span class="footer-year"></span>
-
     </footer>
 
 </body>
